@@ -114,3 +114,18 @@ Sau khi trình duyệt mở địa chỉ `http://localhost:8501`, ở thanh côn
 streamlit run app/app.py
 ```
 > Cung cấp cái nhìn tổng thể xuyên suốt cả 6 mô-đun: Quản lý Dataset, Phân tích Điểm nóng ùn tắc, Dự báo ARIMA/Prophet, Quản lý Thực nghiệm và Nhật ký Kiểm toán Hệ thống.
+
+
+
+## Tài liệu checklist và đánh giá đồ án
+
+Nhóm cung cấp tài liệu tổng hợp checklist, requirements, tiến độ thực hiện và các hạn chế còn tồn tại của đồ án.
+
+**Tài liệu:** [Bảng báo cáo Checklist, Requirements, Tiến độ và Hạn chế đồ án](docs/Bang_Bao_Cao_Checklist_Requirements_Han_Che_Nhom_v2.docx)
+
+**Nội dung chính:**
+- Checklist hoàn thiện hệ thống và đánh giá kết quả của 6 module.
+- Bảng phân công và đóng góp thực tế của 5 thành viên.
+- Đánh giá các yêu cầu chức năng FR1–FR6.
+- Tổng hợp các kỹ thuật SQL Server đã triển khai.
+- Các hạn chế hiện tại và hướng khắc phục, phát triển.
